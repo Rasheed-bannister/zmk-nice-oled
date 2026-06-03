@@ -11,11 +11,12 @@
 #define LAYER_CELL_COUNT 3
 #endif
 
-// Cell geometry (logical canvas pixels). Tweak here if the bar feels cramped.
-#define LAYER_CELL_W 12
-#define LAYER_CELL_H 10
+// Cell geometry (logical canvas pixels). Sized so the whole bar fits the
+// narrow 32px axis: 3 cells * 8 + 2 gaps * 2 = 28px. Tweak if cramped.
+#define LAYER_CELL_W 8
+#define LAYER_CELL_H 8
 #define LAYER_CELL_GAP 2
-#define LAYER_CELL_BORDER 2
+#define LAYER_CELL_BORDER 1
 
 // Segmented layer indicator: one cell per layer, the active layer's cell is
 // filled solid while the rest are drawn as hollow outlines.

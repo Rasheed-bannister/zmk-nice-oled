@@ -62,6 +62,9 @@ struct status_state {
 
 #else
     bool connected;
+#if IS_ENABLED(CONFIG_ZMK_HID_INDICATORS)
+    uint8_t hid_indicators;
+#endif
 #endif
 };
 
